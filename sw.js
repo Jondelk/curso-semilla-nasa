@@ -1,7 +1,7 @@
 /* Curso Semilla Nasa · trabajo sin conexión
    Guarda todas las páginas, estilos, fuentes y logos en la primera visita.
    Si cambia algún archivo del sitio, sube el número de VERSION para que los navegadores lo actualicen. */
-var VERSION = "curso-semilla-nasa-v1";
+var VERSION = "curso-semilla-nasa-v2";
 var ARCHIVOS = [
   "./",
   "index.html",

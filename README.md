@@ -44,7 +44,7 @@ assets/logos/       Logos de Semilla Nasa y de la Uniautónoma del Cauca
 <a class="btn btn-primary" href="PEGUE-AQUÍ-EL-ENLACE" target="_blank" rel="noopener noreferrer"><span>Ver el video</span></a>
 ```
 
-**Después de cualquier cambio**, abra `sw.js` y suba el número de versión de la primera línea útil (por ejemplo, de `curso-semilla-nasa-v1` a `curso-semilla-nasa-v2`). Así los navegadores que ya guardaron el sitio descargan la versión nueva.
+**Después de cualquier cambio**, abra `sw.js` y suba el número de versión de la primera línea útil (por ejemplo, de `curso-semilla-nasa-v2` a `curso-semilla-nasa-v3`). Así los navegadores que ya guardaron el sitio descargan la versión nueva.
 
 **Módulos 2 y 4.** Hoy muestran los contenidos de la tabla general y el aviso «En construcción». Cuando estén listos en el diseño instruccional, se arman con la misma estructura de los módulos 1 y 3.
 
