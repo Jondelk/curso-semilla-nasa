@@ -1,0 +1,139 @@
+/* Actividad «Aprendamos palabras en nasa yuwe» · Módulo 1 */
+.act, .act-hero { --crema-act: #F6EDE2; }
+.act { padding: 1.5rem 0 2.5rem; display: grid; gap: 1.1rem; }
+.act-hero .lead { max-width: 52ch; }
+.act-badges { margin: 1rem 0 0; }
+.badge-review { display: inline-block; background: var(--crema-act, #F6EDE2); color: var(--cafe); border: 2px solid var(--cafe); font-weight: 700; padding: .3rem .8rem; border-radius: 999px; font-size: .92rem; }
+.hero .badge-review { background: #F6EDE2; }
+.badge-review.sm { font-size: .78rem; padding: .1rem .55rem; border-width: 1.5px; margin-left: .3rem; vertical-align: middle; }
+.src-line { margin: 0; font-size: .95rem; color: var(--texto); }
+.nasa { font-family: "Andika", system-ui, sans-serif; font-weight: 700; color: var(--magenta-osc); letter-spacing: .01em; }
+
+/* pasos */
+.steps-nav ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: .4rem; }
+.step-tab { width: 100%; min-height: 52px; display: flex; align-items: center; gap: .5rem; padding: .5rem .6rem; font: inherit; font-weight: 700; font-size: .92rem; text-align: left; color: var(--morado); background: var(--blanco); border: 2px solid var(--linea); border-radius: var(--r-s); cursor: pointer; line-height: 1.2; }
+.step-tab:hover { border-color: var(--magenta); }
+.step-tab[aria-current="step"] { background: var(--morado); color: #fff; border-color: var(--morado); }
+.step-tab.done .st-n { background: var(--cafe); }
+.st-n { flex: none; display: inline-grid; place-items: center; width: 1.8rem; height: 1.8rem; border-radius: 50%; background: var(--magenta); color: #fff; font-size: .95rem; }
+h2 .st-n { width: 2.1rem; height: 2.1rem; margin-right: .3rem; vertical-align: middle; }
+@media (max-width: 44rem) {
+  .steps-nav ol { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .step-tab { flex-direction: column; justify-content: center; text-align: center; padding: .45rem .2rem; font-size: .72rem; gap: .2rem; }
+}
+.act.js-steps .step[hidden] { display: none; }
+.step h2 { display: flex; align-items: center; }
+.step h2:focus { outline: none; }
+.step-pager { display: flex; justify-content: space-between; gap: 1rem; }
+.step-pager .btn { min-width: 9rem; justify-content: center; }
+.step-pager .btn[disabled] { opacity: .35; cursor: default; }
+.row-tools { margin: .4rem 0 1rem; }
+
+/* recorte del dibujo (la imagen original no se modifica: solo se muestra una ventana de la tarjeta) */
+.crop { display: block; position: relative; overflow: hidden; width: 100%; aspect-ratio: 1.4; background: #fff; border-radius: 10px; }
+.crop img { position: absolute; max-width: none; height: auto; }
+.crop-num img { width: 143.571%; left: -21.786%; top: -55.5%; }
+.crop-clima img { width: 122.188%; left: -10.942%; top: -52.766%; }
+
+/* 1. tarjetas que se voltean */
+.flip-grid { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 13.5rem), 1fr)); }
+.flip-grid li { display: flex; flex-direction: column; align-items: center; gap: .35rem; }
+.flip { width: 100%; padding: 0; border: 0; background: none; cursor: pointer; perspective: 900px; font: inherit; color: inherit; border-radius: var(--r); }
+.flip-in { display: grid; position: relative; transition: transform .5s ease; transform-style: preserve-3d; }
+.flip .face { grid-area: 1 / 1; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: .4rem; min-height: 13rem; padding: .8rem; border-radius: var(--r); border: 2px solid var(--linea); backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+.flip .front { background: #fff; }
+.flip .back { background: var(--morado); color: #fff; transform: rotateY(180deg); text-align: center; visibility: hidden; transition: visibility 0s .25s; }
+.flip.is-flipped .flip-in { transform: rotateY(180deg); }
+.flip.is-flipped .back { visibility: visible; transition-delay: 0s; }
+.flip.is-flipped .front { visibility: hidden; transition: visibility 0s .25s; }
+.flip:hover .face { border-color: var(--magenta); }
+.flip .hint { font-size: .85rem; font-weight: 700; color: var(--magenta-osc); }
+.flip .back .nasa { color: #fff; font-size: clamp(2rem, 1.6rem + 1.6vw, 2.6rem); line-height: 1.1; }
+.flip .back .es { font-size: 1.2rem; color: #F6EDE2; }
+.flip .back .src { font-size: .8rem; color: #F7B8D0; }
+.linkish { font: inherit; font-size: .9rem; background: none; border: 0; color: var(--magenta-osc); text-decoration: underline; text-underline-offset: .18em; cursor: pointer; padding: .4rem .3rem; min-height: 44px; }
+.linkish:hover { color: var(--morado); }
+
+/* juegos */
+.game { display: grid; gap: .9rem; }
+.g-progress { margin: 0; font-weight: 700; color: var(--suave); font-size: .95rem; }
+.prompt { display: flex; flex-direction: column; align-items: center; gap: .3rem; padding: 1.2rem 1rem; background: var(--crema-act); border-radius: var(--r); text-align: center; }
+.prompt .big { font-size: clamp(2.6rem, 2rem + 3vw, 4.2rem); line-height: 1.1; }
+.prompt .src { font-size: .85rem; color: var(--suave); }
+.prompt .crop { max-width: 22rem; border: 2px solid var(--linea); }
+.opts-grid { list-style: none; margin: 0; padding: 0; display: grid; gap: .7rem; }
+.opts-grid.hands { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.opts-grid.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.opt { width: 100%; height: 100%; min-height: 64px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .25rem; padding: .7rem .4rem; font: inherit; font-weight: 700; color: var(--morado); background: #fff; border: 3px solid var(--linea); border-radius: var(--r); cursor: pointer; transition: border-color .15s, background .15s; }
+.opt:hover:not([disabled]) { border-color: var(--magenta); }
+.opt[disabled] { cursor: default; }
+.opt.ok { border-color: #1F7A4D; background: #E7F5EC; }
+.opt.no { border-color: #B3261E; background: #FBE9E7; opacity: .75; }
+.opt .opt-n { font-size: 1.6rem; line-height: 1; }
+.opt .opt-l { font-size: .85rem; font-weight: 400; color: var(--suave); }
+.opt.word { font-size: clamp(1.4rem, 1.1rem + 1.4vw, 2.1rem); min-height: 88px; }
+.opt.word .nasa { color: var(--morado); }
+.opt.pic { padding: .4rem; }
+.opt .mark { font-size: .85rem; font-weight: 700; }
+.opt.ok .mark { color: #1F7A4D; }
+.opt.no .mark { color: #B3261E; }
+.hand { width: 100%; max-width: 4.6rem; height: auto; }
+.hand .palm { fill: var(--morado); }
+.hand .up { fill: var(--magenta); }
+.hand .down { fill: #D9C8D8; }
+@media (max-width: 30rem) { .opt .opt-l { display: none; } .opts-grid.hands { gap: .35rem; } .opt { padding: .5rem .2rem; } }
+.feedback { min-height: 1.6rem; font-weight: 700; font-size: 1.08rem; }
+.feedback.ok { color: #1F7A4D; }
+.feedback.no { color: #B3261E; }
+.feedback .fb-card { display: flex; align-items: center; gap: .8rem; margin-top: .5rem; font-weight: 400; color: var(--texto); }
+.feedback .fb-card img { width: 72px; height: auto; border: 1px solid var(--linea); border-radius: 6px; }
+.g-actions { margin: 0; display: flex; gap: .6rem; flex-wrap: wrap; }
+.g-phase { font-weight: 700; color: var(--morado); }
+
+/* 4. memoria */
+.mem-bar { display: flex; flex-wrap: wrap; gap: .6rem 1.6rem; align-items: center; margin-bottom: 1rem; }
+.mem-bar p { margin: 0; font-size: 1.05rem; }
+.mem-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .6rem; }
+.tile { width: 100%; aspect-ratio: 1.4; padding: .3rem; display: grid; place-items: center; font: inherit; border-radius: var(--r-s); border: 3px solid var(--morado); background: var(--morado); color: #fff; cursor: pointer; overflow: hidden; }
+.tile .back-pat { width: 46%; height: auto; opacity: .9; }
+.tile:hover:not([disabled]) { border-color: var(--magenta); }
+.tile.open, .tile.done { background: #fff; color: var(--morado); }
+.tile.done { border-color: #1F7A4D; cursor: default; }
+.tile.open { border-color: var(--magenta); }
+.tile .nasa { font-size: clamp(1.05rem, .7rem + 1.8vw, 2rem); color: var(--morado); }
+.tile .crop { border-radius: 6px; }
+@media (max-width: 30rem) { .mem-grid { gap: .35rem; } .tile { padding: .15rem; border-width: 2px; } }
+
+/* 5. cierre */
+.results { display: grid; gap: .8rem; margin-bottom: 1.2rem; }
+.score-big { display: flex; align-items: baseline; gap: .6rem; flex-wrap: wrap; margin: 0; }
+.score-big strong { font-size: clamp(2.6rem, 2rem + 3vw, 4rem); line-height: 1; color: var(--magenta-osc); }
+.results ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .4rem; }
+.results li { padding: .55rem .8rem; background: var(--crema-act); border-radius: var(--r-s); }
+.word-chips { display: flex; flex-wrap: wrap; gap: .4rem; margin: .3rem 0 0; padding: 0; list-style: none; }
+.word-chips li { padding: .2rem .7rem; border-radius: 999px; background: #E7F5EC; border: 1px solid #1F7A4D; }
+.word-chips li.miss { background: #fff; border-color: var(--linea); color: var(--suave); }
+.reflect { margin-top: 1.2rem; padding: 1.1rem 1.25rem; border: 2px dashed var(--magenta); border-radius: var(--r); }
+.reflect-q { font-size: clamp(1.25rem, 1.1rem + .8vw, 1.6rem); font-weight: 700; color: var(--morado); }
+
+/* tarjeta completa */
+.full-card { border: 0; border-radius: var(--r); padding: 1rem; max-width: min(92vw, 26rem); }
+.full-card::backdrop { background: rgba(48, 0, 60, .7); }
+.full-card img { width: 100%; height: auto; margin: .4rem 0 .8rem; border: 1px solid var(--linea); border-radius: 8px; }
+.full-card form { display: flex; flex-direction: column; align-items: stretch; margin: 0; }
+
+/* modo proyección (para la exposición en el salón) */
+html.proj body { font-size: 1.3rem; }
+html.proj .site-head, html.proj .site-nav, html.proj .site-foot { display: none; }
+html.proj .act-hero { padding: 1rem 0 1.3rem; }
+html.proj .act-hero .lead { display: none; }
+html.proj .wrap { width: min(100% - 2.5rem, 90rem); }
+html.proj .flip-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+html.proj .flip .face { min-height: 15rem; }
+html.proj .prompt .big { font-size: clamp(3.5rem, 2.5rem + 5vw, 6.5rem); }
+html.proj .step-tab { font-size: 1.05rem; }
+html.proj .opt.word { font-size: 2.4rem; }
+html.proj .mem-grid { max-width: 64rem; margin-inline: auto; }
+@media (prefers-reduced-motion: reduce) { .flip-in { transition: none; } }
+@media print { .step-pager, .steps-nav, .js-proj { display: none !important; } .act.js-steps .step[hidden] { display: block; } }
+.act [hidden]{display:none !important}

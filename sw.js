@@ -1,7 +1,7 @@
 /* Curso Semilla Nasa · trabajo sin conexión
    Guarda todas las páginas, estilos, fuentes y logos en la primera visita.
    Si cambia algún archivo del sitio, sube el número de VERSION para que los navegadores lo actualicen. */
-var VERSION = "curso-semilla-nasa-v2";
+var VERSION = "curso-semilla-nasa-v3";
 var ARCHIVOS = [
   "./",
   "index.html",
@@ -13,8 +13,11 @@ var ARCHIVOS = [
   "cierre.html",
   "evaluacion.html",
   "referencias.html",
+  "actividad-palabras-nasa-yuwe.html",
   "css/estilos.css",
   "js/main.js",
+  "css/actividad.css",
+  "js/actividad.js",
   "assets/fonts/andika-latin-400-normal.woff2",
   "assets/fonts/andika-latin-700-normal.woff2",
   "assets/fonts/andika-latin-400-italic.woff2",

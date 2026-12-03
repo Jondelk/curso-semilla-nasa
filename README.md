@@ -15,12 +15,16 @@ modulo-3.html       Módulo 3. Conocimiento y manejo de Semilla Nasa
 modulo-4.html       Módulo 4. Generación de contenido didáctico (en construcción)
 cierre.html         Cierre: sustentación y evaluación
 evaluacion.html     Distribución de la calificación y condiciones de los cuestionarios
-referencias.html    Referencias en formato APA
+referencias.html    Referencias en formato APA y licencia
+actividad-palabras-nasa-yuwe.html   Módulo 1 · Actividad interactiva «Aprendamos palabras en nasa yuwe»
 sw.js               Permite usar el sitio sin conexión (va en la raíz para que cubra todas las páginas)
 css/estilos.css     Estilos con la identidad de Semilla Nasa
 js/main.js          Botón de imprimir, barra de navegación y modo sin conexión
+css/actividad.css   Estilos de la actividad interactiva
+js/actividad.js     Juegos de la actividad interactiva (sin librerías)
 assets/fonts/       Tipografía Andika (licencia SIL Open Font License)
 assets/logos/       Logos de Semilla Nasa y de la Uniautónoma del Cauca
+assets/tarjetas/    Ocho tarjetas de Semilla Nasa (copiadas sin cambios de Jondelk/NasaYuweIA)
 ```
 
 ## Publicarlo en GitHub Pages
@@ -38,13 +42,15 @@ assets/logos/       Logos de Semilla Nasa y de la Uniautónoma del Cauca
 
 ## Cambios frecuentes
 
+**Actividad interactiva.** Las ocho palabras están en el bloque `<script id="palabras">` de `actividad-palabras-nasa-yuwe.html`. Para el modo proyección en el salón, use el botón «Modo proyección»; con un control de presentaciones, Av Pág y Re Pág cambian de parte.
+
 **Agregar el enlace de un video.** En `modulo-1.html` o `modulo-3.html`, busque el texto `Video en preparación` y reemplace ese párrafo completo (`<p class="video-pending">…</p>`) por:
 
 ```html
 <a class="btn btn-primary" href="PEGUE-AQUÍ-EL-ENLACE" target="_blank" rel="noopener noreferrer"><span>Ver el video</span></a>
 ```
 
-**Después de cualquier cambio**, abra `sw.js` y suba el número de versión de la primera línea útil (por ejemplo, de `curso-semilla-nasa-v2` a `curso-semilla-nasa-v3`). Así los navegadores que ya guardaron el sitio descargan la versión nueva.
+**Después de cualquier cambio**, abra `sw.js` y suba el número de versión de la primera línea útil (por ejemplo, de `curso-semilla-nasa-v3` a `curso-semilla-nasa-v4`). Así los navegadores que ya guardaron el sitio descargan la versión nueva.
 
 **Módulos 2 y 4.** Hoy muestran los contenidos de la tabla general y el aviso «En construcción». Cuando estén listos en el diseño instruccional, se arman con la misma estructura de los módulos 1 y 3.
 
