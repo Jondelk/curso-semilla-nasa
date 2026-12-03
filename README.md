@@ -16,7 +16,7 @@ modulo-4.html       Módulo 4. Generación de contenido didáctico (en construcc
 cierre.html         Cierre: sustentación y evaluación
 evaluacion.html     Distribución de la calificación y condiciones de los cuestionarios
 referencias.html    Referencias en formato APA y licencia
-actividad-palabras-nasa-yuwe.html   Módulo 1 · Actividad interactiva «Aprendamos palabras en nasa yuwe»
+actividad-palabras-nasa-yuwe.html   Actividad en clase «Aprendamos palabras en nasa yuwe» (apartado propio del menú)
 sw.js               Permite usar el sitio sin conexión (va en la raíz para que cubra todas las páginas)
 css/estilos.css     Estilos con la identidad de Semilla Nasa
 js/main.js          Botón de imprimir, barra de navegación y modo sin conexión
@@ -50,7 +50,7 @@ assets/tarjetas/    Ocho tarjetas de Semilla Nasa (copiadas sin cambios de Jonde
 <a class="btn btn-primary" href="PEGUE-AQUÍ-EL-ENLACE" target="_blank" rel="noopener noreferrer"><span>Ver el video</span></a>
 ```
 
-**Después de cualquier cambio**, abra `sw.js` y suba el número de versión de la primera línea útil (por ejemplo, de `curso-semilla-nasa-v3` a `curso-semilla-nasa-v4`). Así los navegadores que ya guardaron el sitio descargan la versión nueva.
+**Después de cualquier cambio**, abra `sw.js` y suba el número de versión de la primera línea útil (por ejemplo, de `curso-semilla-nasa-v4` a `curso-semilla-nasa-v5`). Así los navegadores que ya guardaron el sitio descargan la versión nueva.
 
 **Módulos 2 y 4.** Hoy muestran los contenidos de la tabla general y el aviso «En construcción». Cuando estén listos en el diseño instruccional, se arman con la misma estructura de los módulos 1 y 3.
 
